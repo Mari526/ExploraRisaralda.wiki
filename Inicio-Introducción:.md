@@ -1,6 +1,9 @@
 # Inicio/introducción
 ## Explora Risaralda
 ### Descripción del proyecto
+El departamento de Risaralda cuenta con una gran biodiversidad, cultura cafetera, cascadas, paisajes, bosques, lagunas, faunas y hermosos destinos turísticos en constante crecimiento. En la actualidad, los turistas buscan cada vez más acceso a información clara y sencilla sobre los lugares que desean visitar. Sin embargo, existe una notable escasez de servicios que faciliten este acceso, lo que limita el desarrollo del ecoturismo en Risaralda. Esta situación representa una oportunidad valiosa para mejorar la experiencia del viajero y potenciar el turismo en la región.
+En nuestra app se buscará  aprovechar este potencial turístico, vamos a adoptar estrategias innovadoras que cumplan las necesidades de los turistas que desean conocer sobre el departamento de Risaralda. A través de una aplicación web que permita realizar consultas y búsquedas de información  detallada sobre el turismo del departamento de Risaralda, también contribuir al desarrollo sostenible de Risaralda, asegurando que tanto turistas como habitantes puedan disfrutar de las maravillas que ofrece este hermoso lugar mientras se preserva su biodiversidad y cultura.
+
 
 ### Objetivos
 * Recopilar información detallada sobre los lugares turísticos, los alojamientos y sus restaurantes.

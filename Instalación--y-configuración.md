@@ -1,0 +1,17 @@
+# Instalación y Configuración
+## Requisitos previos
+Para ejecutar este proyecto se necesitan tener instalados los siguientes programas: 
+
+**Navegar web:**
+* Chrome, Edge, Firefox, Safari
+
+**Editor de código:**
+* Visual Studio Code
+
+## Clonación de repositorio
+
+
+## Uso de Docker
+
+
+

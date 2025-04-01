@@ -20,9 +20,11 @@ Se eligió este estilo por la simplicidad y rapidez de desarrollo que ofrece par
 **HTML:**
 * Responsabilidad: Define la estructura y la estructura de la pagina web.
 * Descripción: Se utiliza para organizar los elementos (encabezado, párrafos, formularios, etc.) y crear la jerarquía del documento.
+
 **CSS:**
 * Responsabilidad: Controlar la presentación visual de la pagina.
 * Definición: Se utiliza para definir el diseño, los colores, las fuentes, la disposición de los elementos y la adaptación a diferentes dispositivos.
+
 **JavaScript:**
 * Responsabilidad: Agregar interactividad y lógica del lado del cliente.
 * Descripción: Se utiliza para manipular el DOM, responder a eventos del usuario, la validación de formularios, la creación de animaciones.
@@ -32,9 +34,10 @@ Se eligió este estilo por la simplicidad y rapidez de desarrollo que ofrece par
 * HTML5
 * CSS
 * JavaScript
+
 **Herramientas de desarrollo:**
-*Visual Studio Code
-*Git
+* Visual Studio Code
+* Git
 
 
 
